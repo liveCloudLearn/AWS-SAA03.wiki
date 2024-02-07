@@ -18,7 +18,7 @@ To Check if the CLI is installed correctly enter_**##  aws --version**_ so it wi
 ***
 
 To Configure CLI profile aws console 
-aws configure --profile <<name of the profile>>
+aws configure --profile iamadmin-production /**<<name of the profile>>
 1. AWS Access Key ID:
 2. AWS Secret Access Key:
 3. Default Region name : <<ex. us-east-1>>
@@ -26,7 +26,7 @@ aws configure --profile <<name of the profile>>
 To check if the aws profile is configure or not enter below command
 
 # **aws s3 ls --> This will give you list of s3 bucket.**
-# **aws s3 ls --profile <name of profile you create above> **
+# **aws s3 ls --profile iamadmin-production /**<name of profile you create above> **
 
 
 
