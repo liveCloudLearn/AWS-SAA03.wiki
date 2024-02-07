@@ -26,7 +26,7 @@ aws configure --profile <<name of the profile>>
 To check if the aws profile is configure or not enter below command
 
 # **aws s3 ls --> This will give you list of s3 bucket.**
-# **aws s3 ls --profile <<name of profile you create above>> **
+# **aws s3 ls --profile <name of profile you create above> **
 
 
 
